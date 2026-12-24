@@ -1,5 +1,7 @@
-<?php 
+<?php
 
-    define('API_KEY', '71a76c089bf940f096e174712253101');
+// Configure WEATHERAPI_KEY no ambiente do servidor.
+// Nunca armazene chaves reais diretamente no repositório.
+define('API_KEY', getenv('WEATHERAPI_KEY') ?: '');
 
 ?>
